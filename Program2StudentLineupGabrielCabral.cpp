@@ -12,8 +12,12 @@
 /*
 Open input file
 when it fails exit
-compare first and last variables to determine alphabet order
-
+initialize variables for first and last names
+loop through file, read names, set frist and last to names.
+Count each name
+close file
+output total
+output front and end of names
 */
 
 #include <iostream>
@@ -24,13 +28,14 @@ using namespace std;
 //just change ifstream file(your file path location)
 int main()
 {
-    ifstream file("C:\\Users\\gabe\\Desktop\\inputfile1.txt");
+    ifstream file("inputfile1.txt");
     if (!file) {
         cout << "Error opening file inputfile1.txt." << endl;
         return 1;
     }
     string name,first,last;
     int count = 0;
+
     while (getline(file,name)) {
         if (name.empty()) continue;
         if (count == 0) {
