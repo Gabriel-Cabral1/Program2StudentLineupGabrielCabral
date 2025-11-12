@@ -25,7 +25,7 @@ output front and end of names
 #include <string>
 #include <iomanip>
 using namespace std;
-//just change ifstream file(your file path location)
+
 int main()
 {
     ifstream file("inputfile1.txt");
